@@ -1,0 +1,81 @@
+/*header site*/
+header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    border-bottom: 2px solid #ccc;
+    padding: 10px 20px;
+}
+
+li{
+    cursor: pointer;
+}
+
+li:hover {
+    color: pink;
+}
+
+/*style buat menu*/
+header nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+/*jarak buat menu navbar */
+header nav ul li {
+    margin-left: 20px; 
+}
+
+/*body site*/
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/*display site*/
+main {
+    display: flex;
+    flex: 1;
+    padding: 20px;
+    gap: 20px;
+}
+
+/*ruang content*/
+#content {
+    flex: 2; 
+}
+
+/*ruangan aside*/
+aside {
+    flex: 1; 
+    border-left: 1px solid #ccc;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+/* Pilih tag img yang berada di dalam aside */
+aside img {
+    width: 250px;         
+    height: auto;          
+    display: block;       
+    margin: 10px 0;        
+    border-radius: 8px;
+}    
+
+/*footer site*/
+footer {
+    padding: 10px 0;
+    background-color: #f9f9f9;
+    border-top: 1px solid #ccc;
+    margin-top: 20px;
+    clear: both;
+    text-align: center; 
+    padding: 20px;
+    font-size: 0.8rem;
+    color: #555;    
+}
